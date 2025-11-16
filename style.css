@@ -1,0 +1,134 @@
+body{
+text-align: center;   
+background-color: rgb(0, 0, 0); 
+margin: 0;
+}
+
+h1 {
+    
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 80px;
+    color: white;
+    background-color: transparent;
+    /* border: red solid; */
+}
+
+h2 {
+    margin-top: 15px;
+    padding: 0px;
+    font-size: 35px;
+    color: white;
+    background-color: transparent;
+    /* border: red solid; */
+    
+}
+
+.fundo {
+  background-image: url('./images/fundo.jpg'); /* ← caminho da imagem */
+  background-size: cover;                  /* ← cobre toda a div */
+  background-position: center;             /* ← centraliza */
+  background-repeat: no-repeat;            /* ← não repete */
+  text-align: center;
+  color: white;                            /* ← texto visível */
+  padding: 5px;
+  margin-bottom: 40px;
+}
+
+
+#numRodada{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+    padding: 0;
+}
+
+
+#containerJogadasHum{
+    display: flex;
+    /* border: red solid; */
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+#containerPedraHum{
+    cursor: pointer; 
+}
+
+#containerPapelHum{
+    cursor: pointer; 
+}
+
+#containerTesouraHum{
+    cursor: pointer; 
+}
+
+#containerJogadasHum div img{
+    width: 200px;
+    
+}
+
+
+#placar{
+    /* border: red solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+#containerPlacar{
+
+    background-color: #302d2d;
+    border-radius: 20px;
+    width: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+
+}
+
+
+
+#placar img{
+    width: 50px;
+}
+
+#placar span{
+    font-size: 50px;
+    color: white;
+}
+
+
+
+
+
+
+
+/* Quando a tela for menor que 768px (tablet/celular) */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 60px;   /* ← menor em telas pequenas */
+  }
+  h2 {
+    font-size: 30px;
+  }
+}
+
+/* Celulares bem pequenos (ex: iPhone) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+}

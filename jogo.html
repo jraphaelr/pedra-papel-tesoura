@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra, papel e tesoura</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="./images/favicon.png" type="image/png">
+</head>
+<body>
+
+    <div class="fundo">
+        <h1>Pedra, papel ou tesoura?</h1>
+        <h2>Escolha a sua jogada</h2>
+     </div>
+
+    <span id="numRodada">Rodada 1 de 5</span>
+    <div id="containerJogadasHum">
+
+        <div id="containerPedraHum">
+            <img src="./images/PedraHum.png" alt="">
+        </div>
+
+        <div id="containerPapelHum">
+            <img src="./images/PapelHum.png" alt="">
+        </div>
+        
+        <div id="containerTesouraHum">
+            <img src="./images/TesouraHum.png" alt="">
+        </div>
+
+    </div>
+
+    <div id="placar">
+        <div id="containerPlacar">
+            <img src="./images/humano.png" alt="">
+            <span id="pontosHum">0</span>
+            <span id="versus">X</span>
+            <span id="pontosRobo">0</span>
+            <img src="./images/robo.png" alt="">
+        </div>
+    </div>
+
+    <audio id="somVitoria" src="./sound/comemoracao.mp3" preload="auto"></audio>
+    <audio id="somDerrota" src="./sound/SadTrombone.mp3" preload="auto"></audio>
+
+    <script src="teste.js"></script>
+</body>
+</html>
